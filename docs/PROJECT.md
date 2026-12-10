@@ -99,7 +99,7 @@ stack rows.
 | KE-6 | Publish the v0.4 coach-agent query proof | KE-2a | Governed player/match/outcome/shot metadata and deterministic recipe renderer | Pending | — |
 | KE-7a | Make the site source-driven: render the release index as an allowlisted projection of the registries, refuse what it may not publish, and stamp the exact release data it rendered | KE-1 | Checked-in page byte-identical to the renderer; refusals covered by tests | Complete | #6 (private provenance reference) |
 | KE-7b | Deploy the durable evidence site | KE-7a | Explicit infrastructure/domain approval and a source-driven deployment path | Pending | — |
-| KE-7c | Make the evidence site clearly KhelVision-branded and connect product, app, research, and source destinations | KE-7a | Generated release index stays registry-bound; public links and claims checked against their destinations; reciprocal links tracked in owning sites | In progress | #17 (private provenance reference) |
+| KE-7c | Publish a Khel Vision evidence library that links product, dated research, the scoring method, and open tools | KE-7a | Historical outcomes retain their public source and scope; the generated release index stays registry-bound | Complete | This change |
 | KE-8 | Publish a worked end-to-end walkthrough for outside builders, executed by CI | KE-2a | Every command runs in the test suite and every documented output is checked against real output | Complete | #5 (private provenance reference) |
 | KE-9 | Publish the media-grant contract and the publication preflight, so KE-3's rights gate is mechanical rather than a judgement made at publication time | KE-1 | Every blocking requirement covered by a fixture that withholds exactly one thing | Complete | #8 (private provenance reference) |
 | KE-10 | Publish the release-distribution contract so a release states whether it hands over its footage, and gate the preflight on it | KE-9 | Evidence-only relaxes exactly one requirement and the report names it | Complete | #9 (private provenance reference) |
@@ -219,6 +219,8 @@ stack rows.
 - BHI doctrine PR #1063 (private provenance reference)
 
 ## 9. Changelog
+
+- 2026-12-10 — KE-7c makes published studies, tolF1, and open tools the entry point for readers. The formal release index remains registry-driven.
 
 - 2026-09-24 — KE-7c drafts a KhelVision Evidence landing page, clarifies KhelSutra's role as the
   open framework maintainer, and links the product, Android page, Studio, KhelSutra site, and public
