@@ -3,11 +3,11 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>KhelVision Evidence | An open framework by KhelSutra</title>
-    <meta name="description" content="Explore KhelSutra's open sports-video evidence framework, its current release status, and the KhelVision app it helps hold to account.">
+    <title>Khel Vision Evidence Library | Results, scoring and open tools</title>
+    <meta name="description" content="Read Khel Vision's dated rally detection comparisons, learn how tolF1 is calculated, and inspect KhelSutra's open scoring and annotation tools.">
     <link rel="canonical" href="https://evidence.khelsutra.guru/">
-    <meta property="og:title" content="KhelVision Evidence">
-    <meta property="og:description" content="An open framework for evaluating sports-video systems. See the release status, method, and source.">
+    <meta property="og:title" content="Khel Vision Evidence Library">
+    <meta property="og:description" content="Historical rally detection results, the scoring method, and open annotation and evaluation tools.">
     <meta property="og:url" content="https://evidence.khelsutra.guru/">
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="styles.css">
@@ -16,39 +16,120 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="site-name" href="/" aria-label="KhelVision Evidence home">KhelVision <span>Evidence</span></a>
+        <a class="site-name" href="/" aria-label="Khel Vision Evidence Library home">Khel Vision <span>Evidence</span></a>
         <nav aria-label="Page sections">
+          <a href="#results">Results</a>
+          <a href="#method">How we score</a>
+          <a href="#open-tools">Open tools</a>
           <a href="#release-index">Release index</a>
-          <a href="#method">Method</a>
-          <a href="#connected-sites">Connected sites</a>
         </nav>
-        <a class="header-action" href="https://khelvision.com/android">Explore the Android app</a>
+        <a class="header-action" href="https://marketing.khelvision.com/">Product guides</a>
       </div>
     </header>
 
     <main id="main">
       <div class="hero">
         <div class="shell hero-inner">
-          <p class="eyebrow">KhelVision Evidence · An open KhelSutra framework</p>
-          <h1>See what the evidence can show.</h1>
-          <p class="lede">KhelVision is the sports-video app. KhelSutra maintains this open framework for
-            evaluating systems like it. Explore the published release status, the method, and the source
-            without mistaking a model score for a coaching decision.</p>
+          <h1>See how we measure rally detection.</h1>
+          <p class="lede">Explore Khel Vision’s published match-video evaluations. See which rallies
+            the model found, how we compared them with human labels, and what those results tell us
+            about reviewing real footage.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#release-index">Check release status</a>
-            <a class="button button-secondary" href="https://khelvision.com/">Visit KhelVision</a>
+            <a class="button button-primary" href="#results">Read the results</a>
+            <a class="button button-secondary" href="https://marketing.khelvision.com/downloads/khelvision-evaluation-brief.pdf">Open the evaluation PDF</a>
           </div>
         </div>
       </div>
 
       <div class="shell content">
-        <section class="notice" aria-labelledby="release-state">
-          <p class="eyebrow">Read this first</p>
-          <h2 id="release-state">Framework preview</h2>
-          <p>Checked-in examples are synthetic contract fixtures—not product evidence or a blind
-            benchmark. The release index below is rendered from the official and community registries;
-            it is the source of truth for what has actually been published here.</p>
+        <section id="results" aria-labelledby="results-heading">
+          <h2 id="results-heading">Published results</h2>
+          <p class="section-intro">The August 2026 comparison used three previously seen badminton
+            development recordings. Each row compares rally start and end times with human-reviewed
+            references from the same recording. Higher boundary F1 indicates stronger agreement on
+            that recording.</p>
+          <div class="results-table">
+            <table>
+              <caption>August 2026 badminton development comparison · boundary F1 (tolF1)</caption>
+              <thead>
+                <tr><th scope="col">Recording</th><th scope="col">Khel Vision</th><th scope="col">Gemini</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">A</th><td>0.7654</td><td>0.0840</td></tr>
+                <tr><th scope="row">B</th><td>0.8921</td><td>0.0992</td></tr>
+                <tr><th scope="row">C</th><td>0.8974</td><td>0.1538</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The October refresh reran Gemini alone. Both tested Gemini configurations returned
+            timestamps beyond the end of recording C, so the brief reports invalid timelines instead
+            of a score for that recording. These tests leave current Android performance and
+            performance on new courts, sports, or camera setups open.</p>
+          <p><a href="https://marketing.khelvision.com/downloads/khelvision-evaluation-brief.pdf#page=1">Read the scores and October comparison in the 9 October 2026 brief, page 1</a>.</p>
+
+          <div class="grid">
+            <article>
+              <h3>From the first boundary to a playable reel</h3>
+              <p>The August table-tennis delivery trial timed the first detected rally, complete
+                boundaries, rendering, and phone-ready delivery separately. It had no independent
+                rally-quality score. <a href="https://marketing.khelvision.com/downloads/khelvision-evaluation-brief.pdf#page=2">Read the timing table, page 2</a>.</p>
+            </article>
+            <article>
+              <h3>Multi-sport model development</h3>
+              <p>A separate six-clip development panel compared a baseline with an adapted model.
+                The note reports the corrected scoring, where the adapted model improved, and
+                how the locked pickleball result motivated further testing.
+                <a href="https://github.com/Khelvision/evidence/blob/main/docs/DRONACHARYA_V2_A100_DEVELOPMENT_EVIDENCE.md">Read the development note on GitHub</a>.</p>
+            </article>
+          </div>
         </section>
+
+        <section id="method" aria-labelledby="method-heading">
+          <h2 id="method-heading">How tolF1 measures rally boundaries</h2>
+          <p class="section-intro">A reviewer marks the start and end of each rally on the source
+            timeline. A detected interval can match one reference interval on the same court only if
+            both boundaries fall within the declared tolerance. Precision is the share of detections
+            that match. Recall is the share of reference rallies found. F1 balances the two, so
+            extra clips and missed points both lower the score.</p>
+          <p>In the synthetic example, the reviewer marks frames 100–220 and the system predicts
+            104–216. Both boundaries are four frames away, so the interval qualifies with a
+            ten-frame tolerance. The same calculation says nothing about which player won the
+            point, what shot they played, or what a coach should teach.</p>
+          <ul class="resource-list">
+            <li><a href="https://github.com/Khelvision/evidence/blob/main/src/khelsutra_evidence/scoring.py">Inspect the public reference scorer</a></li>
+            <li><a href="https://github.com/Khelvision/evidence/blob/main/docs/COMPARABILITY.md">Check whether two runs are comparable</a></li>
+            <li><a href="https://marketing.khelvision.com/technical#evidence-method">Read the product evaluation method</a></li>
+          </ul>
+        </section>
+
+        <section id="open-tools" aria-labelledby="tools-heading">
+          <h2 id="tools-heading">Inspect and reuse the tools</h2>
+          <div class="link-grid">
+            <a class="link-card" href="https://github.com/Khelvision/rally-annotator">
+              <strong>Rally Annotator</strong><span>Mark start and end times on your own video and export the labels to CSV.</span>
+            </a>
+            <a class="link-card" href="https://github.com/Khelvision/evidence/blob/main/docs/WALKTHROUGH.md">
+              <strong>Run a worked evaluation</strong><span>Score synthetic truth and prediction files with the open CLI and read the output.</span>
+            </a>
+            <a class="link-card" href="https://github.com/Khelvision/evidence/tree/main/schemas/v1">
+              <strong>Public schemas</strong><span>Review the contracts for scores, runs, releases, and provenance.</span>
+            </a>
+            <a class="link-card" href="https://marketing.khelvision.com/examples/rally-index.preview.v1.json">
+              <strong>Sample rally index</strong><span>Inspect a synthetic example of a versioned result with source-aligned intervals.</span>
+            </a>
+            <a class="link-card" href="https://khelsutra.guru/own-model">
+              <strong>Labeling and owner-trained models</strong><span>Read KhelSutra’s original guide to labeling footage and its developer workflow for model adaptation.</span>
+            </a>
+            <a class="link-card" href="https://github.com/Khelvision/evidence">
+              <strong>KhelSutra evidence framework</strong><span>Read the source, inspect the fixtures, and see how formal evidence packages are verified.</span>
+            </a>
+          </div>
+        </section>
+
+        <section aria-labelledby="registry-context">
+          <h2 id="registry-context">Formal evidence releases</h2>
+          <p>The published studies above are dated research. The registry below lists formal
+            evidence packages accepted under the framework’s release contract.</p>
 
       <!-- BEGIN GENERATED release index -->
       <!-- Generated by tools/render_site.py from registry/*.json. Do not hand-edit. -->
@@ -68,64 +149,15 @@
         <p class="provenance">Release data digest <code>3ad3988894d88cf246010023af38c85a075d5a053f75ce48768e7cabac7f537f</code> — the SHA-256 of the canonical projection of the registry entries above.</p>
       </section>
       <!-- END GENERATED release index -->
-
-      <section id="method" aria-labelledby="method-heading">
-        <p class="eyebrow">The method</p>
-        <h2 id="method-heading">What an evidence claim must show</h2>
-        <p class="section-intro">A useful result includes its conditions, costs, rights, and failures.
-          Human interpretation remains separate from what a system observed or calculated.</p>
-        <div class="grid">
-          <article><h3>Real courts</h3><p>Visible and active games, camera conditions, contamination,
-            omissions, corrections, and failures.</p></article>
-          <article><h3>Commercial reality</h3><p>Licensing across code, models, data, media, APIs, codecs,
-            and outputs—unknown is never green.</p></article>
-          <article><h3>Comparable cost</h3><p>USD and accelerator seconds per source hour, retries, manual
-            minutes, and accepted-output cost.</p></article>
-          <article><h3>Owner control</h3><p>Held-out improvement, export, clean restore, prediction replay,
-            promotion, and rollback.</p></article>
-          <article><h3>Human authority</h3><p>Confirmed facts, model observations, calculations, coach
-            assertions, and unknowns remain visibly distinct.</p></article>
-          <article><h3>Reusable tools</h3><p>Validate, score, compare, and package your own work locally;
-            receive a rationale rather than a leaderboard badge.</p></article>
-        </div>
-      </section>
-
-      <section id="connected-sites" aria-labelledby="connected-heading">
-        <p class="eyebrow">Find your way</p>
-        <h2 id="connected-heading">Product, app, and open source</h2>
-        <p class="section-intro">These are distinct surfaces. The KhelVision pages describe the current
-          product; this site records the evidence framework and its release status.</p>
-        <div class="link-grid">
-          <a class="link-card" href="https://khelvision.com/"><span class="link-kind">Product</span>
-            <strong>KhelVision website</strong><span>What the app does and its current alpha status.</span></a>
-          <a class="link-card" href="https://khelvision.com/android"><span class="link-kind">App</span>
-            <strong>Android app page</strong><span>Recording routes, outputs, conditions, and access.</span></a>
-          <a class="link-card" href="https://app.khelvision.com/"><span class="link-kind">Browser app</span>
-            <strong>KhelVision Studio</strong><span>The signed-in owner workspace.</span></a>
-          <a class="link-card" href="https://khelsutra.guru/"><span class="link-kind">KhelSutra</span>
-            <strong>KhelSutra site</strong><span>Project background and recording guidance.</span></a>
-          <a class="link-card" href="https://github.com/Khelvision/evidence"><span class="link-kind">Open source</span>
-            <strong>Evidence framework</strong><span>Schemas, CLI, synthetic examples, and source code.</span></a>
-          <a class="link-card" href="https://github.com/Khelvision/rally-annotator"><span class="link-kind">Open tool</span>
-            <strong>Rally Annotator</strong><span>Owned human labels and their public contracts.</span></a>
-        </div>
-      </section>
-
-      <section class="boundary" aria-labelledby="boundary-heading">
-        <p class="eyebrow">Human authority</p>
-        <h2 id="boundary-heading">The coach makes the call</h2>
-        <p>KhelSutra's framework separates confirmed facts, model observations, calculations, coach
-          assertions, and unknowns. KhelVision can help retrieve, measure, clip, assemble, and explain;
-          the coach—or a person coaching themselves—interprets the evidence and decides what happens next.</p>
-      </section>
+        </section>
       </div>
     </main>
 
     <footer class="site-footer">
       <div class="shell footer-inner">
-        <p><strong>KhelVision Evidence</strong><br>An open framework maintained by KhelSutra.</p>
+        <p><strong>Khel Vision Evidence Library</strong><br>Research and open tools maintained by KhelSutra.</p>
         <nav aria-label="Related sites">
-          <a href="https://khelvision.com/">KhelVision</a>
+          <a href="https://marketing.khelvision.com/">Product guides</a>
           <a href="https://khelvision.com/android">Android app</a>
           <a href="https://khelsutra.guru/">KhelSutra</a>
           <a href="https://github.com/Khelvision/evidence">Source</a>
