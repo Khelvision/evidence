@@ -108,3 +108,22 @@ article p { margin-bottom: 0; }
 .results-table thead th { background: #eceee6; }
 .resource-list { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; padding-left: 1.25rem; }
 #open-tools .link-card { min-height: 0; }
+
+.recording-figures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 960px;
+}
+.recording-figures figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--card);
+}
+.recording-figures img { display: block; width: 100%; height: auto; }
+.recording-figures figcaption { padding: .75rem 1rem; color: var(--muted); }
+@media (max-width: 650px) {
+  .recording-figures { grid-template-columns: minmax(0, 1fr); }
+}

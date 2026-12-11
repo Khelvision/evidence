@@ -41,6 +41,12 @@ exactly that data and nothing else. It moves when the registry data moves, and o
 It is a digest of the *release data*, not of the repository. Binding the deployed page to a source
 revision belongs with the source-driven deployment path tracked as KE-7b.
 
+## Recording setup
+
+The [Khel Vision recording guide](https://marketing.khelvision.com/capture) holds the full visitor guidance.
+The Evidence Library embeds the same WebP files used by the [KhelSutra capture checklist](https://khelsutra.guru/capture).
+Keep those public image URLs stable so a replacement there updates the library without a separate asset upload.
+
 ## Current publication state
 
 The page is publicly reachable at [evidence.khelsutra.guru](https://evidence.khelsutra.guru/)
