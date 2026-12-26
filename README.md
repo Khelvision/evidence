@@ -19,6 +19,17 @@ This repository lets builders validate, score, compare, and package their own ev
 capture conditions, commercialization rights, inference economics, owner-model portability, failures,
 and human authority as first-class data—not prose added after a result looks good.
 
+## December 2026 field results
+
+[Compare the December studies](https://evidence.khelsutra.guru/#results) or
+[download the public brief](https://marketing.khelvision.com/downloads/khelvision-evaluation-brief.pdf).
+The [checked-in tables](site/index.html) report matched intervals, calls, precision, recall and
+boundary F1 alongside incomplete points and extra calls. Each comparison uses the same footage
+for both versions. These studies are separate from the formal release registry.
+
+[Try the method](https://evidence.khelsutra.guru/#method) on your own match. Mark the points before
+looking at suggestions and keep footage private.
+
 ## Current public state
 
 **Framework preview only.** The [release index](https://evidence.khelsutra.guru/#release-index)
