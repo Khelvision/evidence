@@ -10,7 +10,8 @@
     <meta property="og:description" content="December sport comparisons, the scoring method, and open annotation and evaluation tools.">
     <meta property="og:url" content="https://evidence.khelsutra.guru/">
     <meta property="og:type" content="website">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/report-links.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -49,6 +50,12 @@
             the whole point? We compared each candidate with an earlier version on the same footage.
             The biggest timing gain was in table tennis. The number of complete short points stayed
             the same. These research results do not describe a released app update.</p>
+          <div class="result-links">
+            <a href="https://marketing.khelvision.com/downloads/khelvision-evaluation-brief.pdf">Download the full report (PDF)</a>
+            <a href="#method">Try the scoring method</a>
+            <a href="https://khelvision.com/getting-started">Review your own match</a>
+          </div>
+          <p class="source-note">We count report downloads by link source. No cookies or visitor IDs.</p>
           <div class="results-table sport-scores" role="region" aria-label="December scores by sport" tabindex="0">
             <table>
               <caption>Earlier version → candidate · 24–26 December · each sport has its own sample</caption>
@@ -67,7 +74,7 @@
             Racket-sport F1 gives each clip equal weight. Cricket F1 pools both innings of one match.
             See <a href="#method">how to score your own footage</a>.</p>
           <div class="grid december">
-            <article>
+            <article id="table-tennis">
               <h3>Table tennis · less waiting between points</h3>
               <p>Across three clips from previously unseen channels, idle footage fell from 202.18 to
                 121.48 seconds. Complete points in separate clips rose from 55 to 56. Both versions
@@ -75,7 +82,7 @@
               <p>We counted live exchanges at the main table, including warm-ups. On a separate,
                 previously used 83-point clip, F1 fell from 0.8344 to 0.6347.</p>
             </article>
-            <article>
+            <article id="pickleball">
               <h3>Pickleball · fewer empty clips</h3>
               <p>Across six development excerpts from four recordings, calls with no play fell from
                 21 to 14. Idle footage fell from 248.75 to 220.68 seconds. The candidate overlapped
@@ -83,7 +90,7 @@
               <p>The earlier version kept 58 whole. Leaving out one recording reversed that small
                 gain. We need another recording day to check it.</p>
             </article>
-            <article>
+            <article id="badminton">
               <h3>Badminton · tighter cuts cost some play</h3>
               <p>Across 12 recordings, calls with no play fell from 60 to 18. Complete points
                 in separate clips also fell, from 169 to 138. The clips kept 89.05% of playing time,
@@ -91,7 +98,7 @@
               <p>On the two phone excerpts within this set, matches fell from 17 to 15 of 18.
                 Better average timing can still mean a missing serve or finish.</p>
             </article>
-            <article>
+            <article id="cricket">
               <h3>Cricket · every response, many extras</h3>
               <p>We marked batting responses, including leaves, in both innings of one previously
                 unseen 16-minute 41-second recording. Both versions matched all 24. Extra calls fell
