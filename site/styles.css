@@ -156,3 +156,8 @@ article p { margin-bottom: 0; }
   .sport-scores td::before { content: attr(data-label); color: var(--muted); }
   .sport-scores td:last-child { border-bottom: 0; }
 }
+
+.result-links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-weight: 700; }
+.result-links a { padding-block: .55rem; }
+.source-note { margin-top: .25rem; font-size: .875rem; }
+.december article[id] { scroll-margin-top: 1.5rem; }

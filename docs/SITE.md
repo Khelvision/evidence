@@ -55,3 +55,12 @@ project is not connected to this repository, so a source change or merge does **
 page automatically. KE-7b remains open until publication is source-driven and the deployed revision
 can be verified. Compare the live page with a reviewed source revision before calling any copy change
 published.
+
+## Report sources
+
+Use the fixed paths in `site/_redirects` with `#results` to land at the comparison.
+These Pages rewrites keep one canonical document. Group successful HTML entries by
+request path in Cloudflare. Exclude `/qa` and automated tests. Use `/qa#results` for
+manual checks. PDF links carry a single public source label or the QA exclusion.
+The label identifies the link used, even if someone shares it elsewhere. It cannot
+establish a unique visitor or a read. Keep the plain PDF URL available without scripts.
