@@ -26,6 +26,8 @@ classifiers = [
 [project.optional-dependencies]
 dev = [
   "mypy>=1.15,<2",
+  # Newer rpds stubs use Python 3.12 syntax. Keep mypy checking the supported 3.11 target.
+  "rpds-py==0.27.1",
   "pytest>=8.3,<9",
   "pytest-cov>=6,<7",
   "ruff>=0.11,<1",
