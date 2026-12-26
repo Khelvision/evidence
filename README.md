@@ -27,6 +27,17 @@ The [checked-in tables](site/index.html) report matched intervals, calls, precis
 boundary F1 alongside incomplete points and extra calls. Each comparison uses the same footage
 for both versions. These studies are separate from the formal release registry.
 
+| 24–26 December · earlier → candidate | Boundary F1 | What the viewer still needs to check |
+|---|---|---|
+| Table tennis · 61 rallies from three clips | 0.6112 → 0.9195 | Both kept 38 of 43 short points whole. Lost play rose from 0.89 to 1.19 seconds. |
+| Pickleball · 80 rallies from six development excerpts | 0.5440 → 0.7411 | Empty calls fell from 21 to 14. The gain of one whole point reversed when one source was removed. |
+| Badminton · 452 rallies from 12 recordings | 0.8378 → 0.8785 | Complete points in separate clips fell from 169 to 138. |
+| Cricket · 24 batting responses in one match | 0.4898 → 0.5333 | Both matched all 24. Extra calls fell from 50 to 42, leaving candidate precision at 36.4%. |
+
+For racket sports we average F1 across clips, allowing 2 seconds at the start and 1.5 at the end.
+For cricket we pool both innings and allow 2 seconds at each end. Each match uses one suggestion
+and one label. These small studies do not establish performance on a new recording or phone.
+
 [Try the method](https://evidence.khelsutra.guru/#method) on your own match. Mark the points before
 looking at suggestions and keep footage private.
 

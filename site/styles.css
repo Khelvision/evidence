@@ -134,3 +134,25 @@ article p { margin-bottom: 0; }
 #method ol { max-width: 75ch; padding-left: 1.4rem; }
 #method li { margin-bottom: .65rem; }
 #results .results-table td { white-space: nowrap; }
+
+/* Keep each sport's labels and scores together on phone screens. */
+@media (max-width: 960px) {
+  .sport-scores table, .sport-scores caption, .sport-scores tbody,
+  .sport-scores tr, .sport-scores th { display: block; }
+  .sport-scores table { background: transparent; }
+  .sport-scores caption { padding: 0 0 .75rem; }
+  .sport-scores thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .sport-scores tbody { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr)); }
+  .sport-scores tr { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; overflow: hidden; }
+  .sport-scores tbody th { background: #eceee6; }
+  #results .sport-scores td {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .25rem .75rem;
+    padding: .6rem 1rem;
+    white-space: normal;
+  }
+  .sport-scores td::before { content: attr(data-label); color: var(--muted); }
+  .sport-scores td:last-child { border-bottom: 0; }
+}
