@@ -221,7 +221,7 @@ stack rows.
 
 ## 9. Changelog
 
-- 2026-12-27 — KE-7d adds December results and the self-check. The historical studies remain available.
+- 2026-12-27 — KE-7d adds December results and the self-check. The historical studies remain available. A development-only dependency pin keeps the Python 3.11 type check working.
 
 - 2026-12-11 — KE-7c adds a recording setup section using the KhelSutra checklist images and linking to the full Khel Vision guide.
 
