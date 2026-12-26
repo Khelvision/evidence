@@ -101,6 +101,7 @@ stack rows.
 | KE-7b | Deploy the durable evidence site | KE-7a | Explicit infrastructure/domain approval and a source-driven deployment path | Pending | — |
 | KE-7c | Publish a Khel Vision evidence library that links product, dated research, the scoring method, open tools, and recording setup | KE-7a | Historical outcomes retain their public source and scope; the generated release index stays registry-bound | Complete | #19 (private provenance reference) |
 | KE-7d | Publish December sport comparisons and a reader scoring exercise | KE-7c | Paired counts, timing rules, playback trade-offs and study scope stay together. No registry change. | Complete | #22 (private provenance reference) |
+| KE-7e | Make the December comparisons readable on phones and in the repository overview | KE-7d | Each sport shows all measures without horizontal scrolling at phone width | Complete | #23 (private provenance reference) |
 | KE-8 | Publish a worked end-to-end walkthrough for outside builders, executed by CI | KE-2a | Every command runs in the test suite and every documented output is checked against real output | Complete | #5 (private provenance reference) |
 | KE-9 | Publish the media-grant contract and the publication preflight, so KE-3's rights gate is mechanical rather than a judgement made at publication time | KE-1 | Every blocking requirement covered by a fixture that withholds exactly one thing | Complete | #8 (private provenance reference) |
 | KE-10 | Publish the release-distribution contract so a release states whether it hands over its footage, and gate the preflight on it | KE-9 | Evidence-only relaxes exactly one requirement and the report names it | Complete | #9 (private provenance reference) |
@@ -220,6 +221,8 @@ stack rows.
 - BHI doctrine PR #1063 (private provenance reference)
 
 ## 9. Changelog
+
+- 2026-12-27 — KE-7e groups scores by sport on phones, adds a repository summary and records the KE-7d merge.
 
 - 2026-12-27 — KE-7d adds December results and the self-check. The historical studies remain available. A development-only dependency pin keeps the Python 3.11 type check working.
 
@@ -405,7 +408,8 @@ after the merge. Times are IST.
 | KE-8 | #5 | `d13202c` | `f04a78e` | run 17 (private provenance reference) success | 12:27:30 | 12:25:25 | **no — green 2m05s after** |
 | KE-7a | #6 | `be6f30b` | `82e3f02` | run 20 (private provenance reference) success | 12:37:10 | 12:34:11 | **no — green 2m59s after** |
 | KE-7c | #19 | `4bdea96` | `426f2b1` | run 59 (private provenance reference) success | 2026-12-10 22:26:51 | 2026-12-10 22:27:35 | yes |
-| KE-7d | #22 | See PR head | See merge event | See terminal CI summary on the reviewed head | See status timestamp | See merge event | Verify against PR timestamps |
+| KE-7d | #22 | `34d3943` | `3a387b8` | run 66 (private provenance reference) success | 2026-12-27 00:59:42 | 2026-12-27 00:59:59 | yes |
+| KE-7e | #23 | See PR head | See merge event | See terminal CI summary on the reviewed head | See status timestamp | See merge event | Verify against PR timestamps |
 | KE-9b | #10 | `05f9d3b` | `2b99707` | run 32 (private provenance reference) success | before merge | 2026-08-28 12:00 | yes |
 | KE-9c | #11 | `ca3c407` | `380b221` | run 35 (private provenance reference) success | 12:14:13 | 12:18:01 | yes |
 | KE-11 | #12 | `2efaeeb` | `20fe5c7` | run 41 (private provenance reference) success | 12:59:04 | 14:56:09 | yes |
