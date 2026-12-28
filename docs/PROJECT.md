@@ -1,7 +1,7 @@
 # KhelSutra evidence delivery program
 
 > **Status:** `IN PROGRESS` · **Owner:** Avi Dullu · **Created:** 2026-08-22 ·
-> **Last updated:** 2026-12-27 (report discovery)
+> **Last updated:** 2026-12-28 (report links for individual Shorts)
 >
 > **Lifecycle:** `DRAFT -> IN PROGRESS -> DONE -> ARCHIVED`
 >
@@ -102,6 +102,7 @@ stack rows.
 | KE-7c | Publish a Khel Vision evidence library that links product, dated research, the scoring method, open tools, and recording setup | KE-7a | Historical outcomes retain their public source and scope; the generated release index stays registry-bound | Complete | #19 (private provenance reference) |
 | KE-7d | Publish December sport comparisons and a reader scoring exercise | KE-7c | Paired counts, timing rules, playback trade-offs and study scope stay together. No registry change. | Complete | #22 (private provenance reference) |
 | KE-7e | Make the December comparisons readable on phones and in the repository overview | KE-7d | Each sport shows all measures without horizontal scrolling at phone width | Complete | #23 (private provenance reference) |
+| KE-7g | Distinguish the three December Shorts and their paid destinations | KE-7f | Six fixed routes label all report links, preserve PDF fragments and exclude QA. | Complete | #25 (private provenance reference) |
 | KE-7f | Link from sport results to the report and scoring exercise | KE-7e | Static channel paths, aggregate report attribution and a QA exclusion. The PDF remains accessible without scripts. | Complete | #24 (private provenance reference) |
 | KE-8 | Publish a worked end-to-end walkthrough for outside builders, executed by CI | KE-2a | Every command runs in the test suite and every documented output is checked against real output | Complete | #5 (private provenance reference) |
 | KE-9 | Publish the media-grant contract and the publication preflight, so KE-3's rights gate is mechanical rather than a judgement made at publication time | KE-1 | Every blocking requirement covered by a fixture that withholds exactly one thing | Complete | #8 (private provenance reference) |
@@ -223,6 +224,7 @@ stack rows.
 
 ## 9. Changelog
 
+- 2026-12-28 — KE-7g gives each December Short separate organic and ad links. Shared links retain their original labels.
 - 2026-12-27 — KE-7f adds a report link beside the scores and fixed source labels. The registry is unchanged.
 - 2026-12-27 — KE-7e groups scores by sport on phones, adds a repository summary and records the KE-7d merge.
 
@@ -412,6 +414,7 @@ after the merge. Times are IST.
 | KE-7c | #19 | `4bdea96` | `426f2b1` | run 59 (private provenance reference) success | 2026-12-10 22:26:51 | 2026-12-10 22:27:35 | yes |
 | KE-7d | #22 | `34d3943` | `3a387b8` | run 66 (private provenance reference) success | 2026-12-27 00:59:42 | 2026-12-27 00:59:59 | yes |
 | KE-7e | #23 | `4314f59` | `dec8dd3` | run 68 (private provenance reference) success | 2026-12-27 01:02:47 | 2026-12-27 01:03:10 | yes |
+| KE-7g | #25 | See PR head | See merge event | See terminal CI summary on the reviewed head | See status timestamp | See merge event | Verify against PR timestamps |
 | KE-7f | #24 | See PR head | See merge event | See terminal CI summary on the reviewed head | See status timestamp | See merge event | Verify against PR timestamps |
 | KE-9b | #10 | `05f9d3b` | `2b99707` | run 32 (private provenance reference) success | before merge | 2026-08-28 12:00 | yes |
 | KE-9c | #11 | `ca3c407` | `380b221` | run 35 (private provenance reference) success | 12:14:13 | 12:18:01 | yes |

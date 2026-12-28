@@ -64,3 +64,18 @@ request path in Cloudflare. Exclude `/qa` and automated tests. Use `/qa#results`
 manual checks. PDF links carry a single public source label or the QA exclusion.
 The label identifies the link used, even if someone shares it elsewhere. It cannot
 establish a unique visitor or a read. Keep the plain PDF URL available without scripts.
+
+Use these paths on the Evidence Library host. Append `#results` to open the scores.
+The two columns distinguish the link used, even when both show the same video.
+
+| December 2026 Short | Organic | Reserved for ads |
+|---|---|---|
+| Badminton · ptemSYbbWjQ | /yt-badminton1 | /ad-badminton1 |
+| Table tennis · ugaUAHYHiTU | /yt-tt1 | /ad-tt1 |
+| Pickleball · u4X-HPG5TV0 | /yt-pickleball1 | /ad-pickleball1 |
+
+Keep each path attached to that video. Add future paths to the marketing Worker
+allowlist before publishing the matching rewrites and script. Shared profile and
+explainer links remain unattributed to any individual Short. Without JavaScript
+the unlabelled download still works. For a live test append `?qa=1` before the fragment.
+Run `node --test tests/report-links.test.mjs` to check the paths and PDF anchors.
